@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#33232a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="back" viewBox="0 0 64 64">
+    <path d="M25 6c1 10-5 11-13 13-6 2-7 6-7 14m34-27c-1 10 5 11 13 13 6 2 7 6 7 14M13 29c0 12 9 15 4 28m34-28c0 12-9 15-4 28"/>
+    <path d="M32 13v43" stroke-dasharray="1 6" stroke-width="4"/>
+    <path d="M9 10l5 3m41-3-5 3M17 4l1 4m29-4-1 4"/>
+  </symbol>
+  <symbol id="heart" viewBox="0 0 64 64">
+    <path d="M9 28C3 11 22 3 32 18 42 3 61 11 55 28M13 40q7 8 19 17 12-9 19-17"/>
+    <path d="M3 34h17l6-11 8 22 6-16 4 5h17"/>
+  </symbol>
+  <symbol id="move" viewBox="0 0 64 64">
+    <circle cx="34" cy="12" r="6"/>
+    <path d="M7 17q24 20 47-3M31 25l-5 14-17 16m17-16 16-2 12 18M6 38q2 5 6 7m32-40q7 0 13 3"/>
+    <path d="M46 26q6-2 11-7"/>
+  </symbol>
+</svg>
