@@ -18,6 +18,12 @@ The pages below list current prices in euros and explain how to book. Trial sess
 - [Therapeutic exercise and sport-specific training for kids in Vienna](https://asyafit.com/kids-en.html)
 - [Therapeutische Übungen und sportartspezifisches Training für Kinder in Wien](https://asyafit.com/kids-de.html)
 
+## About Asya
+
+- [Обо мне и моём пути в спорте](https://asyafit.com/about.html)
+- [My path from gymnastics and dance to coaching in Vienna](https://asyafit.com/about-en.html)
+- [Mein Weg zur Trainerin in Wien](https://asyafit.com/about-de.html)
+
 ## Prices and booking
 
 - [Women's sessions, prices and Pilates schedule](https://asyafit.com/en.html#formats)
