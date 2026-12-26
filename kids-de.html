@@ -12,9 +12,9 @@
 <link rel="alternate" hreflang="de" href="https://asyafit.com/kids-de.html">
 <link rel="alternate" hreflang="x-default" href="https://asyafit.com/kids.html">
 <link rel="describedby" href="https://asyafit.com/llms.txt" type="text/plain">
-<link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="booking.css?v=2">
-<script src="booking.js" type="module"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="booking.css?v=3">
+<script src="booking.js?v=2" type="module"></script>
 </head>
 <body id="top" class="children">
 <header>
@@ -32,34 +32,82 @@
 <a class="pill" href="#prices">Training wählen</a>
 </section>
 <section id="prices">
-<h2>Training & Preise</h2>
-<p class="session-info">Wien, 2. Bezirk · Pro Einheit im Paket 60–90 min</p>
-<div class="grid">
-<article class="trial" data-offer="trial">
+<div class="comparison-heading">
 <div>
+<h2>Training & Preise</h2>
+<p class="session-info">Wien, 2. Bezirk</p>
+</div>
+<a class="jump" href="#packages">Trainingspakete <span aria-hidden="true">↓</span></a>
+</div>
+<div class="quick-links" role="navigation" aria-label="Zur Trainingsform">
+<a href="#trial" class="tone-trial">Einstieg <strong>30 €</strong></a>
+<a href="#exercise" class="tone-exercise">Übungen <strong>ab 50 €</strong></a>
+<a href="#sport" class="tone-sport">Sport <strong>ab 50 €</strong></a>
+</div>
+<div class="comparison" id="directions">
+<article class="option tone-trial" id="trial" data-offer="trial">
 <h3>Probetraining</h3>
-<p>Für die ersten 20 Minuten wähle ich Bewegungstests, die zum Alter und zu den Interessen deines Kindes passen. Danach besprechen wir 20 Minuten lang deine Wünsche für dein Kind und legen gemeinsam die ersten Ziele fest.</p>
-</div>
-<div class="trial-action">
+<div class="option-meta">
 <div class="price">30 € <small>40 Minuten</small></div>
-<a class="pill" href="#contact">Termin anfragen</a>
+<span class="time">40 Min.</span>
 </div>
+<ul class="facts">
+<li><strong>Schwerpunkt</strong>Den passenden Einstieg für dein Kind finden.</li>
+<li><strong>Für wen</strong>Du möchtest deine Anliegen besprechen und dein Kind möchte mich kennenlernen.</li>
+<li><strong>Was wir machen</strong>20 Minuten für altersgerechte Bewegungstests und 20 Minuten für ein Gespräch mit dir.</li>
+<li><strong>Was ihr mitnehmt</strong>Wir legen gemeinsam ein erstes Ziel fest und wählen die Trainingsform.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Termin anfragen</a></div>
 </article>
+<article class="option tone-exercise" id="exercise">
+<h3>Therapeutische Übungen</h3>
+<div class="option-meta">
+<div class="price">ab 50 € <small>pro Einheit im Paket</small></div>
+<span class="time">60–90 Min.</span>
+</div>
+<ul class="facts">
+<li><strong>Schwerpunkt</strong>Gleichgewicht, Koordination und Sicherheit im Alltag.</li>
+<li><strong>Für wen</strong>Deinem Kind fällt es zum Beispiel schwer, beim Schuheanziehen auf einem Bein zu stehen.</li>
+<li><strong>Was wir machen</strong>Spiele und Übungen zur Gewichtsverlagerung, passend zu Alter und Interessen deines Kindes.</li>
+<li><strong>Was ihr mitnehmt</strong>Dein Kind übt, das Gleichgewicht zu halten und sich selbstständig zu bewegen.</li>
+</ul>
+<div class="actions"><a class="pill" href="#packages">Paket wählen</a></div>
+</article>
+<article class="option tone-sport" id="sport">
+<h3>Sportartspezifisches Training</h3>
+<div class="option-meta">
+<div class="price">ab 50 € <small>pro Einheit im Paket</small></div>
+<span class="time">60–90 Min.</span>
+</div>
+<ul class="facts">
+<li><strong>Schwerpunkt</strong>Die Bewegungen, die dein Kind in seiner Sportart braucht.</li>
+<li><strong>Für wen</strong>Dein Kind trainiert bereits und möchte einzelne Techniken verbessern.</li>
+<li><strong>Was wir machen</strong>Wir üben etwa den Richtungswechsel beim Fußball oder die Landung nach einem Sprung beim Turnen.</li>
+<li><strong>Was ihr mitnehmt</strong>Dein Kind lernt, Fehler in einer vertrauten Bewegung zu erkennen und zu korrigieren.</li>
+</ul>
+<div class="actions"><a class="pill" href="#packages">Paket wählen</a></div>
+</article>
+</div>
+<div id="packages">
+<h3>Trainingspakete</h3>
+<p>Für therapeutische Übungen und sportartspezifisches Training · 60–90 Minuten pro Einheit</p>
+<div class="grid">
 <article data-offer="kids-5">
-<h3>5 Einheiten</h3>
+<h4>5 Einheiten</h4>
 <div class="price">300 € <small>60 € pro Einheit</small></div>
 <a class="pill" href="#contact">Anfragen</a>
 </article>
 <article data-offer="kids-10">
-<h3>10 Einheiten</h3>
+<h4>10 Einheiten</h4>
 <div class="price">550 € <small>55 € pro Einheit</small></div>
 <a class="pill" href="#contact">Anfragen</a>
 </article>
 <article data-offer="kids-15">
-<h3>15 Einheiten</h3>
+<h4>15 Einheiten</h4>
 <div class="price">750 € <small>50 € pro Einheit</small></div>
 <a class="pill" href="#contact">Anfragen</a>
 </article>
+</div>
 </div>
 </section>
 <section id="approach">
@@ -76,19 +124,6 @@
 <div><dt>Schritt für Schritt selbstständig</dt><dd>Sobald dein Kind eine Bewegung sicher ausführt, erhöhe ich den Schwierigkeitsgrad. Zum Beispiel gehen wir anfangs Hand in Hand über einen schmalen Weg. Dann hält sich dein Kind nur noch an meinem Finger fest. Mit der Zeit schafft es den ganzen Weg allein.</dd></div>
 <div><dt>Eigene Fortschritte</dt><dd>Ich schaue, was dein Kind heute schon kann und wie es sich zu Beginn bewegt hat. Manchmal ist es ein großer Schritt, einen Ball zu fangen, der zuvor immer durch die Hände gerutscht ist. Manchmal ist es der Wunsch, etwas noch einmal auszuprobieren, vor dem es früher Angst hatte.</dd></div>
 </dl>
-</section>
-<section id="directions">
-<h2>Den Schwerpunkt wählen</h2>
-<div class="grid">
-<article>
-<h3>Therapeutische Übungen</h3>
-<p>Wir üben Bewegungen, die dein Kind im Alltag braucht. Fällt es ihm zum Beispiel schwer, im Stehen die Schuhe anzuziehen, können wir daran arbeiten, sicher auf einem Bein zu stehen.</p>
-</article>
-<article>
-<h3>Sportartspezifisches Training</h3>
-<p>Wenn dein Kind schon Sport treibt, üben wir gezielt Bewegungen aus seiner Sportart. Beim Fußball kann das ein schneller Richtungswechsel sein, beim Turnen eine kontrollierte Landung nach einem Sprung.</p>
-</article>
-</div>
 </section>
 <section id="faq">
 <h2>Fragen von Eltern</h2>

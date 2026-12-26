@@ -7,7 +7,7 @@ import { calendarFor, revolut } from './paid-booking.js';
   const copy = {
     ru: {
       duration: '60–90 мин', buffer: 'В календаре я резервирую 90 минут, чтобы у нас был запас времени.',
-      pay: "Выбрать время в Google",
+      pay: "Выбрать время в Google", chooseTime: "Выбрать время",
       paymentInfo: kids ? "Выберите пакет и забронируйте первое занятие в Google Календаре. В поле «training format» укажите размер пакета и язык. После подтверждения вернитесь на сайт и нажмите «Оплатить» под своим тарифом." : "Выберите время в Google Календаре. В поле «training format» укажите формат и язык. После подтверждения вернитесь сюда для оплаты через Revolut.",
       bookingIntro: kids ? "Для пробной тренировки отправьте заявку. Для регулярных занятий выберите пакет и забронируйте первое занятие в Google Календаре. В поле «training format» укажите размер пакета и язык." : "В Google Календаре можно записаться на персональную или парную тренировку, а также на занятие для мам. Для записи на пробную тренировку или групповой пилатес отправьте заявку.",
       proceedAfter: "Оплатить после подтверждения",
@@ -35,7 +35,7 @@ import { calendarFor, revolut } from './paid-booking.js';
     },
     en: {
       duration: '60–90 min', buffer: 'I reserve 90 minutes in the calendar so we have time to spare.',
-      pay: "Choose a time in Google",
+      pay: "Choose a time in Google", chooseTime: "Choose a time",
       paymentInfo: kids ? "Choose a package and book the first session in Google Calendar. Enter the package size and language under “training format”. After confirmation, return to the site and select “Pay” under your chosen option." : "Choose a time in Google Calendar. Enter the session type and language under “training format”. Once confirmed, come back here to pay via Revolut.",
       bookingIntro: kids ? "Send a request for a trial session. For regular sessions, choose a package and book the first session in Google Calendar. Enter the package size and language under “training format”." : "Book personal, duo and moms’ sessions in Google Calendar. For a trial session or group Pilates, send a request.",
       proceedAfter: "Pay after confirmation",
@@ -63,7 +63,7 @@ import { calendarFor, revolut } from './paid-booking.js';
     },
     de: {
       duration: '60–90 min', buffer: 'Ich reserviere im Kalender 90 Minuten, damit wir genug Zeit haben.',
-      pay: "Termin bei Google wählen",
+      pay: "Termin bei Google wählen", chooseTime: "Termin wählen",
       paymentInfo: kids ? "Wähle dein Paket und buche die erste Einheit in Google Kalender. Gib unter „training format“ die Paketgröße und Sprache an. Kehre nach der Bestätigung zur Website zurück und wähle „Bezahlen“ bei deinem Angebot." : "Wähle einen Termin in Google Kalender. Gib unter „training format“ die Trainingsform und Sprache an. Kehre nach der Bestätigung zur Zahlung per Revolut hierher zurück.",
       bookingIntro: kids ? "Für ein Probetraining schick mir eine Anfrage. Für regelmäßige Termine wähle dein Paket und buche die erste Einheit in Google Kalender. Gib unter „training format“ die Paketgröße und Sprache an." : "Buche Einzeltraining, Training zu zweit oder Training für Mamas in Google Kalender. Für ein Probetraining oder Pilates in der Gruppe schick mir eine Anfrage.",
       proceedAfter: "Nach Bestätigung bezahlen",
@@ -90,15 +90,17 @@ import { calendarFor, revolut } from './paid-booking.js';
       insta:'Für Instagram kopiere den Text und füge ihn im Chat ein.', start:'Anfrage starten'
     }
   }[language];
-  const cards = [...document.querySelectorAll('#prices article, #formats article')];
+  const cards = [...document.querySelectorAll('article[data-offer]')];
   const contacts = document.querySelector('.contacts');
   if (!cards.length || !contacts || !window.HTMLDialogElement) return;
   const contact = prefix => contacts.querySelector('a[href^="'+prefix+'"]').href;
   const offers = cards.map(card => ({
     trial: card.dataset.offer === 'trial',
     calendar: calendarFor(card.dataset.offer),
-    group: card.querySelector('.group-info')?.textContent,
-    name: card.querySelector('h3').textContent,
+    group: card.dataset.offer === 'group'
+      ? card.querySelector('.time').textContent + ' · ' + card.querySelector('.group-info').textContent
+      : null,
+    name: card.querySelector('h3, h4').textContent,
     price: card.querySelector('.price').firstChild.textContent.trim() +
       ' (' + card.querySelector('.price small').textContent.trim() + ')'
   }));
@@ -256,12 +258,12 @@ import { calendarFor, revolut } from './paid-booking.js';
       get('.copy').textContent = copy.manual;
     }
   };
-  const grid = cards[0].parentElement;
+  const section = cards[0].closest('section');
   const help = document.createElement('button');
   help.className = 'booking-help';
   help.textContent = copy.help;
   help.onclick = () => open(offers.length);
-  grid.after(help);
+  section.append(help);
   const start = document.createElement('div');
   start.className = 'booking-start';
   start.innerHTML = `<p>${copy.intro}</p><a class="pill" href="#contact">${copy.start}</a>`;
@@ -300,7 +302,7 @@ import { calendarFor, revolut } from './paid-booking.js';
       checkout.querySelector('strong').textContent = offers[index].price;
       checkout.showModal();
     };
-    (card.querySelector('.trial-action') || card).append(button);
+    (card.querySelector('.actions') || card).append(button);
   });
   const firstPaid = offers.findIndex(item => item.calendar);
   const defaultChoice = firstPaid < 0 ? offers.length : firstPaid;
@@ -317,7 +319,7 @@ import { calendarFor, revolut } from './paid-booking.js';
     start.querySelector('p').textContent = copy.bookingIntro;
     start.querySelector('a').textContent = copy.pay;
     cards.forEach((card, index) => {
-      if (offers[index].calendar) card.querySelector('.pill').textContent = copy.pay;
+      if (offers[index].calendar) card.querySelector('.pill').textContent = copy.chooseTime;
     });
   }
   connect(start.querySelector('a'),defaultChoice);

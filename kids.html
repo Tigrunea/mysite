@@ -12,9 +12,9 @@
 <link rel="alternate" hreflang="de" href="https://asyafit.com/kids-de.html">
 <link rel="alternate" hreflang="x-default" href="https://asyafit.com/kids.html">
 <link rel="describedby" href="https://asyafit.com/llms.txt" type="text/plain">
-<link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="booking.css?v=2">
-<script src="booking.js" type="module"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="booking.css?v=3">
+<script src="booking.js?v=2" type="module"></script>
 </head>
 <body id="top" class="children">
 <header>
@@ -32,34 +32,82 @@
 <a class="pill" href="#prices">Выбрать тренировку</a>
 </section>
 <section id="prices">
-<h2>Тренировки и цены</h2>
-<p class="session-info">Вена, 2-й район · Занятия в пакете по 60–90 мин</p>
-<div class="grid">
-<article class="trial" data-offer="trial">
+<div class="comparison-heading">
 <div>
+<h2>Тренировки и цены</h2>
+<p class="session-info">Вена, 2-й район</p>
+</div>
+<a class="jump" href="#packages">Пакеты занятий <span aria-hidden="true">↓</span></a>
+</div>
+<div class="quick-links" role="navigation" aria-label="Перейти к формату">
+<a href="#trial" class="tone-trial">Пробная <strong>30 €</strong></a>
+<a href="#exercise" class="tone-exercise">ЛФК <strong>от 50 €</strong></a>
+<a href="#sport" class="tone-sport">Спорт <strong>от 50 €</strong></a>
+</div>
+<div class="comparison" id="directions">
+<article class="option tone-trial" id="trial" data-offer="trial">
 <h3>Пробная тренировка</h3>
-<p>Первые 20 минут мы с ребёнком выполняем двигательные тесты. Я подбираю их под его возраст и интересы. Ещё 20 минут мы с вами обсудим ваш запрос и определим, над чем поработать в первую очередь.</p>
-</div>
-<div class="trial-action">
+<div class="option-meta">
 <div class="price">30 € <small>40 минут</small></div>
-<a class="pill" href="#contact">Оставить заявку</a>
+<span class="time">40 мин</span>
 </div>
+<ul class="facts">
+<li><strong>Фокус</strong>Понять, с чего начать и что важно для вашей семьи.</li>
+<li><strong>Кому подходит</strong>Хотите обсудить свой запрос и познакомить ребёнка со мной.</li>
+<li><strong>Что входит</strong>20 минут на двигательные тесты по возрасту и 20 минут на разговор с вами.</li>
+<li><strong>Что даст занятие</strong>Вместе определим первую цель и выберем направление занятий.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Оставить заявку</a></div>
 </article>
+<article class="option tone-exercise" id="exercise">
+<h3>Лечебная физкультура (ЛФК)</h3>
+<div class="option-meta">
+<div class="price">от 50 € <small>за занятие в пакете</small></div>
+<span class="time">60–90 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Равновесие, координация и уверенность в повседневных движениях.</li>
+<li><strong>Кому подходит</strong>Ребёнку бывает трудно удержать равновесие, когда он обувается стоя.</li>
+<li><strong>Что входит</strong>Игры и упражнения на перенос веса с учётом возраста и интересов ребёнка.</li>
+<li><strong>Что даст занятие</strong>Ребёнок учится удерживать равновесие и выполнять движение самостоятельно.</li>
+</ul>
+<div class="actions"><a class="pill" href="#packages">Выбрать пакет</a></div>
+</article>
+<article class="option tone-sport" id="sport">
+<h3>Подготовка к спорту</h3>
+<div class="option-meta">
+<div class="price">от 50 € <small>за занятие в пакете</small></div>
+<span class="time">60–90 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Техника движений, которые нужны в конкретном виде спорта.</li>
+<li><strong>Кому подходит</strong>Ребёнок уже тренируется и хочет увереннее выполнять отдельные элементы.</li>
+<li><strong>Что входит</strong>Разберём, например, смену направления в футболе или приземление в гимнастике.</li>
+<li><strong>Что даст занятие</strong>Ребёнок учится замечать и исправлять ошибки в знакомом движении.</li>
+</ul>
+<div class="actions"><a class="pill" href="#packages">Выбрать пакет</a></div>
+</article>
+</div>
+<div id="packages">
+<h3>Пакеты занятий</h3>
+<p>Для ЛФК и подготовки к спорту · 60–90 минут за занятие</p>
+<div class="grid">
 <article data-offer="kids-5">
-<h3>5 тренировок</h3>
+<h4>5 тренировок</h4>
 <div class="price">300 € <small>60 € за занятие</small></div>
 <a class="pill" href="#contact">Записаться</a>
 </article>
 <article data-offer="kids-10">
-<h3>10 тренировок</h3>
+<h4>10 тренировок</h4>
 <div class="price">550 € <small>55 € за занятие</small></div>
 <a class="pill" href="#contact">Записаться</a>
 </article>
 <article data-offer="kids-15">
-<h3>15 тренировок</h3>
+<h4>15 тренировок</h4>
 <div class="price">750 € <small>50 € за занятие</small></div>
 <a class="pill" href="#contact">Записаться</a>
 </article>
+</div>
 </div>
 </section>
 <section id="approach">
@@ -76,19 +124,6 @@
 <div><dt>От поддержки к самостоятельности</dt><dd>Я усложняю задание, когда ребёнок уже уверенно выполняет движение. Например, сначала мы идём по узкой дорожке за руку. Потом ребёнок держится только за мой палец, а со временем проходит весь путь сам.</dd></div>
 <div><dt>Личный прогресс</dt><dd>Я сравниваю то, что у ребёнка получается сегодня, с тем, как он двигался раньше. Иногда важный шаг — поймать мяч, который раньше всё время выскальзывал из рук. А иногда — самому предложить повторить то, что раньше было страшно попробовать.</dd></div>
 </dl>
-</section>
-<section id="directions">
-<h2>Как выбираем направление</h2>
-<div class="grid">
-<article>
-<h3>Лечебная физкультура (ЛФК)</h3>
-<p>Подбираю упражнения для движений, которые важны ребёнку в повседневной жизни. Если ему сложно удерживать равновесие, когда он обувается стоя, можем поработать над устойчивостью на одной ноге.</p>
-</article>
-<article>
-<h3>Подготовка к выбранному виду спорта</h3>
-<p>Если ребёнок уже занимается спортом, разбираем движения, которые ему нужны на тренировках. В футболе это может быть быстрая смена направления, а в гимнастике — устойчивое приземление после прыжка.</p>
-</article>
-</div>
 </section>
 <section id="faq">
 <h2>Вопросы родителей</h2>

@@ -12,9 +12,9 @@
 <link rel="alternate" hreflang="de" href="https://asyafit.com/de.html">
 <link rel="alternate" hreflang="x-default" href="https://asyafit.com/">
 <link rel="describedby" href="https://asyafit.com/llms.txt" type="text/plain">
-<link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="booking.css?v=2">
-<script src="booking.js" type="module"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="booking.css?v=3">
+<script src="booking.js?v=2" type="module"></script>
 </head>
 <body id="top">
 <header>
@@ -57,44 +57,92 @@
 </dl>
 </section>
 <section id="formats">
+<div class="comparison-heading">
+<div>
 <h2>Тренировки и цены</h2>
 <p class="session-info">Вена, 2-й район</p>
-<div class="grid">
-<article class="trial" data-offer="trial">
+</div>
+<a class="jump" href="#trial">Пробная · 30 € <span aria-hidden="true">↓</span></a>
+</div>
+<div class="quick-links" role="navigation" aria-label="Перейти к формату">
+<a href="#personal" class="tone-personal">Персонально <strong>80 €</strong></a>
+<a href="#duo" class="tone-duo">Вдвоём <strong>55 € <small>с каждой</small></strong></a>
+<a href="#moms" class="tone-moms">Для мам <strong>65 €</strong></a>
+<a href="#group" class="tone-group">Пилатес <strong>25 €</strong></a>
+</div>
+<div class="comparison">
+<article class="option tone-personal" id="personal" data-offer="personal">
+<h3>Персонально</h3>
+<div class="option-meta">
+<div class="price">80 € <small>за занятие</small></div>
+<span class="time">60–90 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Твоя цель и детальный разбор техники.</li>
+<li><strong>Кому подходит</strong>Хочешь один на один разобраться, почему движение даётся с трудом.</li>
+<li><strong>Что входит</strong>Подбираю упражнения под твою цель и объясняю каждую правку.</li>
+<li><strong>Что получишь</strong>Поймёшь, как самой проверить технику и подобрать нагрузку.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Записаться</a></div>
+</article>
+<article class="option tone-duo" id="duo" data-offer="duo">
+<h3>Вдвоём</h3>
+<div class="option-meta">
+<div class="price">55 € <small>с каждой участницы</small></div>
+<span class="time">60–90 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Тренируетесь вместе, у каждой своя нагрузка.</li>
+<li><strong>Кому подходит</strong>Хочешь заниматься с подругой, даже если у вас разный опыт.</li>
+<li><strong>Что входит</strong>Покажу каждой свой вариант упражнения и помогу выбрать темп.</li>
+<li><strong>Что получишь</strong>Обе будете знать, когда и как усложнить упражнение.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Записаться</a></div>
+</article>
+<article class="option tone-moms" id="moms" data-offer="moms">
+<h3>Для мам</h3>
+<div class="option-meta">
+<div class="price">65 € <small>за занятие</small></div>
+<span class="time">60–90 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Сила и подвижность для повседневных дел.</li>
+<li><strong>Кому подходит</strong>Хочешь выделить время на себя. Чтобы поддержать мам, я сделала занятие доступнее.</li>
+<li><strong>Что входит</strong>Укрепим ноги и спину. Разберём, как поднимать малыша с пола.</li>
+<li><strong>Что получишь</strong>Поймёшь, как распределять нагрузку, когда несёшь ребёнка.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Записаться</a></div>
+</article>
+<article class="option tone-group" id="group" data-offer="group">
+<h3>Пилатес в группе</h3>
+<div class="option-meta">
+<div class="price">25 € <small>за занятие</small></div>
+<span class="time">55 мин</span>
+</div>
+<ul class="facts">
+<li><strong>Фокус</strong>Точность движений и контроль каждого повторения.</li>
+<li><strong>Кому подходит</strong>Любишь заниматься в группе. <span class="group-info">Пт, 17:30–18:25 с 22 января 2027 · Только на английском</span></li>
+<li><strong>Что входит</strong>Покажу исходное положение, разберём дыхание и плавные переходы.</li>
+<li><strong>Что получишь</strong>Научишься сохранять технику, даже когда устаёшь.</li>
+</ul>
+<div class="actions"><a class="pill" href="#contact">Записаться</a></div>
+</article>
+</div>
+<article id="trial" class="trial" data-offer="trial">
 <div>
 <h3>Пробная тренировка</h3>
-<p>20 минут мы посвятим тестам на подвижность и контроль движений. Ещё 20 минут обсудим, что тебе хочется изменить и с чего лучше начать.</p>
+<p>Хочешь понять, с чего начать?</p>
 </div>
-<div class="trial-action">
+<ul class="trial-points">
+<li>20 минут на тесты подвижности и контроля движений.</li>
+<li>20 минут на обсуждение твоих целей.</li>
+<li>Решим, над чем поработать в первую очередь.</li>
+</ul>
+<div class="actions">
 <div class="price">30 € <small>40 минут</small></div>
 <a class="pill" href="#contact">Оставить заявку</a>
 </div>
 </article>
-<article data-offer="personal">
-<h3>Персонально</h3>
-<strong class="duration">60–90 мин</strong>
-<p>Всё внимание тебе. Разберём технику и подберём упражнения под твою цель и уровень подготовки.</p>
-<div class="price">80 € <small>за занятие</small></div>
-<a class="pill" href="#contact">Записаться</a>
-</article><article data-offer="duo">
-<h3>Вдвоём</h3>
-<strong class="duration">60–90 мин</strong>
-<p>Приходи с подругой. Вы занимаетесь вместе, а нагрузку я подбираю для каждой отдельно.</p>
-<div class="price">55 € <small>с каждой участницы</small></div>
-<a class="pill" href="#contact">Записаться</a>
-</article><article data-offer="moms">
-<h3>Для мам</h3>
-<strong class="duration">60–90 минут всего за 65 €</strong>
-<p>Мне важно поддерживать женщин, которые каждый день заботятся о других. Поэтому я сделала тренировки для мам доступнее. Это время — для тебя. Поработаем над силой и подвижностью с учётом того, что важно именно тебе.</p>
-<div class="price">65 € <small>за занятие</small></div>
-<a class="pill" href="#contact">Записаться</a>
-</article><article data-offer="group">
-<h3>Пилатес в группе</h3>
-<strong class="group-info">С 22 января 2027 по пятницам, 17:30–18:25 · 55 минут · Только на английском</strong>
-<p>На занятиях мы уделяем особое внимание технике. Я показываю, как выстроить исходное положение, согласовать дыхание с движением и сохранить контроль до конца каждого повторения.</p>
-<div class="price">25 € <small>за занятие</small></div>
-<a class="pill" href="#contact">Записаться</a>
-</article></div>
 </section>
 
 <section id="approach">
