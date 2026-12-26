@@ -14,17 +14,8 @@
   });
 
   const url = new URL(location.href);
-  const current = document.documentElement.lang;
-  const page = url.pathname.split('/').pop();
-  // Keep links to the old inline biography working.
-  if (url.hash === '#about' && ['', 'index.html', 'en.html', 'de.html'].includes(page)) {
-    const destination = current === 'ru' ? 'about.html' : 'about-' + current + '.html';
-    location.replace(destination + url.search);
-    return;
-  }
-
   // The Russian pages also serve as the automatic entry points.
-  if (current !== 'ru') return;
+  if (document.documentElement.lang !== 'ru') return;
   if (url.searchParams.get('lang') === 'ru') return;
 
   let saved;
@@ -39,6 +30,6 @@
     .find(code => supported.includes(code)) || 'en';
 
   if (language === 'ru') return;
-  const prefix = ['kids.html', 'about.html'].includes(page) ? page.replace('.html', '-') : '';
+  const prefix = url.pathname.endsWith('/kids.html') ? 'kids-' : '';
   location.replace(prefix + language + '.html' + url.search + url.hash);
 })();
