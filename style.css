@@ -156,12 +156,14 @@ body:not(.children) #approach{padding-top:0}
 }
 .coach{position:relative;background:var(--pink);min-height:min(46vw,810px);padding-right:51%}
 .coach h1{font-size:min(5.85vw,98px);white-space:nowrap}
+.coach h1:where(:lang(en),:lang(de)){font-size:min(5.35vw,84px)}
 .portrait{position:absolute;right:var(--edge);width:min(40vw,640px);inset-block:9%}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:53% center;border-radius:48% 48% 24px 24px}
 .portrait:before{content:'✳';position:absolute;top:3%;left:5%;color:var(--butter);font:min(9vw,145px)/1 Arial;transform:rotate(12deg)}
 @media(max-width:660px) and (min-height:741px),(max-width:569px){
 .coach{padding:24px var(--edge) 36px}
 .coach h1{font-size:11.5vw}
+.coach h1:where(:lang(en),:lang(de)){font-size:10.5vw}
 .portrait{position:relative;inset:auto;width:100%;height:65vw;margin-bottom:24px}
 .portrait img{border-radius:48% 48% 18px 18px}
 .portrait:before{font-size:17vw}
